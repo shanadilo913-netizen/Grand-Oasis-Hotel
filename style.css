@@ -1,0 +1,88 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: violet;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hotel-card {
+    background: white;
+    padding: 2.5rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    max-width: 400px;
+    width: 90%;
+}
+
+.header-section h1 {
+    color: #1a1a1a;
+    margin-bottom: 0.5rem;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #eeeeee;
+    margin-bottom: 1.5rem;
+}
+
+.counter-module h3 {
+    font-size: 1.1rem;
+    color: #444;
+    margin-bottom: 1rem;
+}
+
+.counter-display {
+    font-size: 4rem;
+    font-weight: bold;
+    color: #2d3436;
+    margin-bottom: 1.5rem;
+}
+
+.button-group {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+}
+
+button {
+    padding: 10px 25px;
+    font-size: 1.5rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 80px;
+}
+
+#increment-btn {
+    background-color: #00b894;
+    color: white;
+}
+
+#decrement-btn {
+    background-color: #fab1a0;
+    color: white;
+}
+
+#increment-btn:hover {
+    background-color: #00a082;
+    transform: translateY(-2px);
+}
+
+#decrement-btn:hover {
+    background-color: #e17055;
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: translateY(0);
+}
